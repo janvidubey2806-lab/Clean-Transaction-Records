@@ -1,0 +1,5 @@
+Issue,Records_Affected,Action
+Exact duplicate rows,25,"Removed exact duplicates, kept first copy"
+Invalid dates,10,Quarantined invalid date records
+Missing unit prices,8,Quarantined records with missing prices
+Category labels,8,Trimmed leading and trailing spaces

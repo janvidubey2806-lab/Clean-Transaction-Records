@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal dataset reconciliation,Accepted + quarantined = deduplicated records,True,PASS,Record count reconciliation
+T02,Empty input,Empty input contains zero records,True,PASS,Empty DataFrame check
+T03,Invalid date,Invalid date is detected,True,PASS,Date parsing check
